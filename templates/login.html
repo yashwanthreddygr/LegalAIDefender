@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login | LegalAI Defender</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+<style>
+/* FULL SCREEN CENTER */
+.login-wrapper {
+    height: 100vh;
+    width: 100vw;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: radial-gradient(circle at center, #111827, #0B0F19);
+}
+
+/* GLASS CARD */
+.login-card {
+    width: 100%;
+    max-width: 400px;
+
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(20px);
+
+    padding: 40px;
+    border-radius: 20px;
+
+    box-shadow: 0 0 60px rgba(0,0,0,0.6);
+    text-align: center;
+
+    animation: fadeIn 0.6s ease;
+}
+
+/* TITLE */
+.login-card h2 {
+    margin-bottom: 20px;
+}
+
+/* INPUT */
+.input-group {
+    margin-bottom: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+
+    border-radius: 10px;
+    border: none;
+
+    background: #111827;
+    color: white;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 12px;
+
+    border-radius: 10px;
+    border: none;
+
+    background: linear-gradient(135deg, #3B82F6, #2563EB);
+    color: white;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+/* FOOTER TEXT */
+.subtext {
+    margin-top: 10px;
+    font-size: 12px;
+    color: #9CA3AF;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="login-wrapper">
+
+    <div class="login-card">
+
+        <h2>⚖️ LegalAI Defender</h2>
+        <p class="subtext">Secure login to continue</p>
+
+        <form method="POST">
+
+            <div class="input-group">
+                <input type="text" name="username" placeholder="Username" required>
+            </div>
+
+            <div class="input-group">
+                <input type="password" name="password" placeholder="Password" required>
+            </div>
+
+            <button type="submit">Login</button>
+
+        </form>
+
+        <p class="subtext">Demo: any username & password</p>
+
+    </div>
+
+</div>
+
+</body>
+</html>
